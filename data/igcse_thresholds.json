@@ -1,0 +1,506 @@
+{
+  "0400": {
+    "name": "Art & Design",
+    "max_weighted": 200,
+    "components": {
+      "P1": {
+        "name": "Component 1: Coursework",
+        "max": 100,
+        "weight": 1.0
+      },
+      "P2": {
+        "name": "Component 2: Externally Set Assignment",
+        "max": 100,
+        "weight": 1.0
+      }
+    },
+    "thresholds": {
+      "A*": 154,
+      "A": 134,
+      "B": 114,
+      "C": 94,
+      "D": 76,
+      "E": 58,
+      "F": 40,
+      "G": 22
+    }
+  },
+  "0610": {
+    "name": "Biology",
+    "max_weighted": 200,
+    "components": {
+      "P2": {
+        "name": "Multiple Choice (Extended)",
+        "max": 40,
+        "weight": 1.5
+      },
+      "P4": {
+        "name": "Theory (Extended)",
+        "max": 80,
+        "weight": 1.25
+      },
+      "P6": {
+        "name": "Alternative to Practical",
+        "max": 40,
+        "weight": 1.0
+      }
+    },
+    "thresholds": {
+      "A*": 160,
+      "A": 135,
+      "B": 112,
+      "C": 91,
+      "D": 78,
+      "E": 66,
+      "F": 54,
+      "G": 41
+    }
+  },
+  "0450": {
+    "name": "Business Studies",
+    "max_weighted": 160,
+    "components": {
+      "P1": {
+        "name": "Short Answer and Data Response",
+        "max": 80,
+        "weight": 1.0
+      },
+      "P2": {
+        "name": "Case Study",
+        "max": 80,
+        "weight": 1.0
+      }
+    },
+    "thresholds": {
+      "A*": 104,
+      "A": 87,
+      "B": 69,
+      "C": 52,
+      "D": 43,
+      "E": 34,
+      "F": 26,
+      "G": 18
+    }
+  },
+  "0620": {
+    "name": "Chemistry",
+    "max_weighted": 200,
+    "components": {
+      "P2": {
+        "name": "Multiple Choice (Extended)",
+        "max": 40,
+        "weight": 1.5
+      },
+      "P4": {
+        "name": "Theory (Extended)",
+        "max": 80,
+        "weight": 1.25
+      },
+      "P6": {
+        "name": "Alternative to Practical",
+        "max": 40,
+        "weight": 1.0
+      }
+    },
+    "thresholds": {
+      "A*": 161,
+      "A": 134,
+      "B": 110,
+      "C": 86,
+      "D": 73,
+      "E": 61,
+      "F": 50,
+      "G": 39
+    }
+  },
+  "0478": {
+    "name": "Computer Science",
+    "max_weighted": 150,
+    "components": {
+      "P1": {
+        "name": "Computer Systems",
+        "max": 75,
+        "weight": 1.0
+      },
+      "P2": {
+        "name": "Algorithms, Programming and Logic",
+        "max": 75,
+        "weight": 1.0
+      }
+    },
+    "thresholds": {
+      "A*": 109,
+      "A": 88,
+      "B": 67,
+      "C": 46,
+      "D": 38,
+      "E": 31,
+      "F": 23,
+      "G": 15
+    }
+  },
+  "0455": {
+    "name": "Economics",
+    "max_weighted": 150,
+    "components": {
+      "P1": {
+        "name": "Multiple Choice",
+        "max": 30,
+        "weight": 1.5
+      },
+      "P2": {
+        "name": "Structured Questions",
+        "max": 90,
+        "weight": 1.16667
+      }
+    },
+    "thresholds": {
+      "A*": 124,
+      "A": 105,
+      "B": 87,
+      "C": 70,
+      "D": 58,
+      "E": 48,
+      "F": 38,
+      "G": 27
+    }
+  },
+  "0500": {
+    "name": "English - First Language",
+    "max_weighted": 160,
+    "components": {
+      "P1": {
+        "name": "Reading",
+        "max": 80,
+        "weight": 1.0
+      },
+      "P2": {
+        "name": "Writing",
+        "max": 80,
+        "weight": 1.0
+      }
+    },
+    "thresholds": {
+      "A*": 132,
+      "A": 114,
+      "B": 96,
+      "C": 80,
+      "D": 66,
+      "E": 52,
+      "F": 39,
+      "G": 27
+    }
+  },
+  "0475": {
+    "name": "English - Literature",
+    "max_weighted": 100,
+    "components": {
+      "P1": {
+        "name": "Poetry and Prose",
+        "max": 50,
+        "weight": 1.0
+      },
+      "P2": {
+        "name": "Drama",
+        "max": 50,
+        "weight": 1.0
+      }
+    },
+    "thresholds": {
+      "A*": 74,
+      "A": 63,
+      "B": 52,
+      "C": 42,
+      "D": 36,
+      "E": 29,
+      "F": 23,
+      "G": 16
+    }
+  },
+  "0680": {
+    "name": "Environmental Management",
+    "max_weighted": 160,
+    "components": {
+      "P1": {
+        "name": "Theory",
+        "max": 80,
+        "weight": 1.0
+      },
+      "P2": {
+        "name": "Management in Context",
+        "max": 80,
+        "weight": 1.0
+      }
+    },
+    "thresholds": {
+      "A*": 120,
+      "A": 106,
+      "B": 92,
+      "C": 78,
+      "D": 65,
+      "E": 52,
+      "F": 40,
+      "G": 28
+    }
+  },
+  "0520": {
+    "name": "French - Foreign Language",
+    "max_weighted": 200,
+    "components": {
+      "P1": {
+        "name": "Listening",
+        "max": 40,
+        "weight": 1.25
+      },
+      "P2": {
+        "name": "Reading",
+        "max": 45,
+        "weight": 1.11111
+      },
+      "P3": {
+        "name": "Speaking",
+        "max": 40,
+        "weight": 1.25
+      },
+      "P4": {
+        "name": "Writing",
+        "max": 45,
+        "weight": 1.11111
+      }
+    },
+    "thresholds": {
+      "A*": 166,
+      "A": 143,
+      "B": 120,
+      "C": 96,
+      "D": 81,
+      "E": 66,
+      "F": 51,
+      "G": 37
+    }
+  },
+  "0460": {
+    "name": "Geography",
+    "max_weighted": 220,
+    "components": {
+      "P1": {
+        "name": "Geographical Themes",
+        "max": 75,
+        "weight": 1.33333
+      },
+      "P2": {
+        "name": "Geographical Skills",
+        "max": 60,
+        "weight": 1.0
+      },
+      "P4": {
+        "name": "Alternative to Coursework",
+        "max": 60,
+        "weight": 1.0
+      }
+    },
+    "thresholds": {
+      "A*": 170,
+      "A": 148,
+      "B": 126,
+      "C": 104,
+      "D": 90,
+      "E": 75,
+      "F": 61,
+      "G": 47
+    }
+  },
+  "0457": {
+    "name": "Global Perspectives",
+    "max_weighted": 200,
+    "components": {
+      "P1": {
+        "name": "Component 1: Written Examination",
+        "max": 70,
+        "weight": 1.0
+      },
+      "P2": {
+        "name": "Component 2: Individual Report",
+        "max": 60,
+        "weight": 1.0
+      },
+      "P3": {
+        "name": "Component 3: Team Project",
+        "max": 70,
+        "weight": 1.0
+      }
+    },
+    "thresholds": {
+      "A*": 156,
+      "A": 140,
+      "B": 124,
+      "C": 108,
+      "D": 95,
+      "E": 82,
+      "F": 69,
+      "G": 55
+    }
+  },
+  "0549": {
+    "name": "Hindi as a Second Language",
+    "max_weighted": 90,
+    "components": {
+      "P1": {
+        "name": "Listening",
+        "max": 60,
+        "weight": 1.0
+      },
+      "P2": {
+        "name": "Reading and Writing",
+        "max": 30,
+        "weight": 1.0
+      }
+    },
+    "thresholds": {
+      "A*": 69,
+      "A": 61,
+      "B": 52,
+      "C": 44,
+      "D": 36,
+      "E": 30,
+      "F": 23,
+      "G": 16
+    }
+  },
+  "0470": {
+    "name": "History",
+    "max_weighted": 150,
+    "components": {
+      "P1": {
+        "name": "Structured Questions",
+        "max": 60,
+        "weight": 1.0
+      },
+      "P2": {
+        "name": "Document Questions",
+        "max": 40,
+        "weight": 1.125
+      },
+      "P4": {
+        "name": "Alternative to Coursework",
+        "max": 40,
+        "weight": 1.125
+      }
+    },
+    "thresholds": {
+      "A*": 98,
+      "A": 84,
+      "B": 70,
+      "C": 55,
+      "D": 47,
+      "E": 40,
+      "F": 32,
+      "G": 25
+    }
+  },
+  "0580": {
+    "name": "Mathematics",
+    "max_weighted": 200,
+    "components": {
+      "P2": {
+        "name": "Paper 2 (Extended)",
+        "max": 100,
+        "weight": 1.0
+      },
+      "P4": {
+        "name": "Paper 4 (Extended)",
+        "max": 100,
+        "weight": 1.0
+      }
+    },
+    "thresholds": {
+      "A*": 174,
+      "A": 148,
+      "B": 116,
+      "C": 86,
+      "D": 66,
+      "E": 49
+    }
+  },
+  "0606": {
+    "name": "Additional Mathematics",
+    "max_weighted": 160,
+    "components": {
+      "P1": {
+        "name": "Paper 1",
+        "max": 80,
+        "weight": 1.0
+      },
+      "P2": {
+        "name": "Paper 2",
+        "max": 80,
+        "weight": 1.0
+      }
+    },
+    "thresholds": {
+      "A*": 136,
+      "A": 111,
+      "B": 84,
+      "C": 51,
+      "D": 36,
+      "E": 23
+    }
+  },
+  "0625": {
+    "name": "Physics",
+    "max_weighted": 200,
+    "components": {
+      "P2": {
+        "name": "Multiple Choice (Extended)",
+        "max": 40,
+        "weight": 1.5
+      },
+      "P4": {
+        "name": "Theory (Extended)",
+        "max": 80,
+        "weight": 1.25
+      },
+      "P6": {
+        "name": "Alternative to Practical",
+        "max": 40,
+        "weight": 1.0
+      }
+    },
+    "thresholds": {
+      "A*": 142,
+      "A": 123,
+      "B": 104,
+      "C": 84,
+      "D": 72,
+      "E": 61,
+      "F": 48,
+      "G": 37
+    }
+  },
+  "0495": {
+    "name": "Sociology",
+    "max_weighted": 160,
+    "components": {
+      "P1": {
+        "name": "Paper 1",
+        "max": 80,
+        "weight": 1.0
+      },
+      "P2": {
+        "name": "Paper 2",
+        "max": 80,
+        "weight": 1.0
+      }
+    },
+    "thresholds": {
+      "A*": 124,
+      "A": 104,
+      "B": 83,
+      "C": 64,
+      "D": 52,
+      "E": 41,
+      "F": 29,
+      "G": 17
+    }
+  }
+}

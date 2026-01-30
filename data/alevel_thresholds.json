@@ -1,0 +1,599 @@
+{
+  "9706": {
+    "name": "Accounting",
+    "max_weighted": 250,
+    "components": {
+      "P1": {
+        "name": "Multiple Choice",
+        "max": 30,
+        "weight": 1.16667
+      },
+      "P2": {
+        "name": "Fundamentals of Accounting",
+        "max": 90,
+        "weight": 1.0
+      },
+      "P3": {
+        "name": "Financial Accounting",
+        "max": 75,
+        "weight": 1.0
+      },
+      "P4": {
+        "name": "Cost and Management Accounting",
+        "max": 50,
+        "weight": 1.0
+      }
+    },
+    "thresholds": {
+      "A*": 190,
+      "A": 166,
+      "B": 137,
+      "C": 116,
+      "D": 94,
+      "E": 72
+    }
+  },
+  "9479": {
+    "name": "Art & Design",
+    "max_weighted": 400,
+    "components": {
+      "P1": {
+        "name": "Component 1: Coursework",
+        "max": 100,
+        "weight": 1.0
+      },
+      "P2": {
+        "name": "Component 2: Externally Set Assignment",
+        "max": 100,
+        "weight": 1.0
+      },
+      "P3": {
+        "name": "Component 3: Personal Investigation",
+        "max": 100,
+        "weight": 2.0
+      }
+    },
+    "thresholds": {
+      "A*": 337,
+      "A": 297,
+      "B": 257,
+      "C": 217,
+      "D": 177,
+      "E": 137
+    }
+  },
+  "9700": {
+    "name": "Biology",
+    "max_weighted": 260,
+    "components": {
+      "P1": {
+        "name": "Multiple Choice",
+        "max": 40,
+        "weight": 1.0
+      },
+      "P2": {
+        "name": "AS Level Structured Questions",
+        "max": 60,
+        "weight": 1.0
+      },
+      "P3": {
+        "name": "Advanced Practical Skills",
+        "max": 40,
+        "weight": 0.75
+      },
+      "P4": {
+        "name": "A Level Structured Questions",
+        "max": 100,
+        "weight": 1.0
+      },
+      "P5": {
+        "name": "Planning, Analysis and Evaluation",
+        "max": 30,
+        "weight": 1.0
+      }
+    },
+    "thresholds": {
+      "A*": 196,
+      "A": 172,
+      "B": 148,
+      "C": 128,
+      "D": 107,
+      "E": 86
+    }
+  },
+  "9609": {
+    "name": "Business",
+    "max_weighted": 200,
+    "components": {
+      "P1": {
+        "name": "Business Concepts 1",
+        "max": 40,
+        "weight": 1.0
+      },
+      "P2": {
+        "name": "Business Concepts 2",
+        "max": 60,
+        "weight": 1.0
+      },
+      "P3": {
+        "name": "Business Decision-Making",
+        "max": 60,
+        "weight": 1.0
+      },
+      "P4": {
+        "name": "Business Strategy",
+        "max": 40,
+        "weight": 1.0
+      }
+    },
+    "thresholds": {
+      "A*": 161,
+      "A": 149,
+      "B": 138,
+      "C": 121,
+      "D": 106,
+      "E": 92
+    }
+  },
+  "9701": {
+    "name": "Chemistry",
+    "max_weighted": 260,
+    "components": {
+      "P1": {
+        "name": "Multiple Choice",
+        "max": 40,
+        "weight": 1.0
+      },
+      "P2": {
+        "name": "AS Level Structured Questions",
+        "max": 60,
+        "weight": 1.0
+      },
+      "P3": {
+        "name": "Advanced Practical Skills",
+        "max": 40,
+        "weight": 0.75
+      },
+      "P4": {
+        "name": "A Level Structured Questions",
+        "max": 100,
+        "weight": 1.0
+      },
+      "P5": {
+        "name": "Planning, Analysis and Evaluation",
+        "max": 30,
+        "weight": 1.0
+      }
+    },
+    "thresholds": {
+      "A*": 198,
+      "A": 174,
+      "B": 152,
+      "C": 126,
+      "D": 98,
+      "E": 70
+    }
+  },
+  "9708": {
+    "name": "Economics",
+    "max_weighted": 180,
+    "components": {
+      "P1": {
+        "name": "AS Level Multiple Choice",
+        "max": 30,
+        "weight": 1.0
+      },
+      "P2": {
+        "name": "AS Level Data Response and Essays",
+        "max": 60,
+        "weight": 1.0
+      },
+      "P3": {
+        "name": "A Level Multiple Choice",
+        "max": 30,
+        "weight": 1.0
+      },
+      "P4": {
+        "name": "A Level Data Response and Essays",
+        "max": 60,
+        "weight": 1.0
+      }
+    },
+    "thresholds": {
+      "A*": 126,
+      "A": 110,
+      "B": 94,
+      "C": 81,
+      "D": 68,
+      "E": 56
+    }
+  },
+  "9093": {
+    "name": "English Language",
+    "max_weighted": 200,
+    "components": {
+      "P1": {
+        "name": "Reading",
+        "max": 50,
+        "weight": 1.0
+      },
+      "P2": {
+        "name": "Writing",
+        "max": 50,
+        "weight": 1.0
+      },
+      "P3": {
+        "name": "Language Analysis",
+        "max": 50,
+        "weight": 1.0
+      },
+      "P4": {
+        "name": "Language Topics",
+        "max": 50,
+        "weight": 1.0
+      }
+    },
+    "thresholds": {
+      "A*": 160,
+      "A": 139,
+      "B": 120,
+      "C": 102,
+      "D": 84,
+      "E": 68
+    }
+  },
+  "9239": {
+    "name": "Global Perspectives & Research",
+    "max_weighted": 250,
+    "components": {
+      "P1": {
+        "name": "Component 1: Written Examination",
+        "max": 45,
+        "weight": 1.0
+      },
+      "P2": {
+        "name": "Component 2: Essay",
+        "max": 40,
+        "weight": 1.0
+      },
+      "P3": {
+        "name": "Component 3: Team Project",
+        "max": 40,
+        "weight": 1.0
+      },
+      "P4": {
+        "name": "Component 4: Cambridge Research Report",
+        "max": 85,
+        "weight": 1.47059
+      }
+    },
+    "thresholds": {
+      "A*": 189,
+      "A": 172,
+      "B": 154,
+      "C": 137,
+      "D": 119,
+      "E": 103
+    }
+  },
+  "9489": {
+    "name": "History",
+    "max_weighted": 200,
+    "components": {
+      "P1": {
+        "name": "Document Question",
+        "max": 40,
+        "weight": 1.0
+      },
+      "P2": {
+        "name": "Outline Study",
+        "max": 60,
+        "weight": 1.0
+      },
+      "P3": {
+        "name": "Interpretations Question",
+        "max": 40,
+        "weight": 1.0
+      },
+      "P4": {
+        "name": "Depth Study",
+        "max": 60,
+        "weight": 1.0
+      }
+    },
+    "thresholds": {
+      "A*": 152,
+      "A": 135,
+      "B": 119,
+      "C": 103,
+      "D": 87,
+      "E": 72
+    }
+  },
+  "9709": {
+    "name": "Mathematics",
+    "max_weighted": 350,
+    "components": {
+      "P1": {
+        "name": "Pure Mathematics 1",
+        "max": 75,
+        "weight": 1.0
+      },
+      "P2": {
+        "name": "Pure Mathematics 2",
+        "max": 50,
+        "weight": 1.0
+      },
+      "P3": {
+        "name": "Pure Mathematics 3",
+        "max": 75,
+        "weight": 1.0
+      },
+      "P4": {
+        "name": "Mechanics",
+        "max": 50,
+        "weight": 1.0
+      },
+      "P5": {
+        "name": "Probability & Statistics 1",
+        "max": 50,
+        "weight": 1.0
+      },
+      "P6": {
+        "name": "Probability & Statistics 2",
+        "max": 50,
+        "weight": 1.0
+      }
+    },
+    "thresholds": {
+      "A*": 312,
+      "A": 276,
+      "B": 238,
+      "C": 185,
+      "D": 140,
+      "E": 95
+    }
+  },
+  "9702": {
+    "name": "Physics",
+    "max_weighted": 260,
+    "components": {
+      "P1": {
+        "name": "Multiple Choice",
+        "max": 40,
+        "weight": 1.0
+      },
+      "P2": {
+        "name": "AS Level Structured Questions",
+        "max": 60,
+        "weight": 1.0
+      },
+      "P3": {
+        "name": "Advanced Practical Skills",
+        "max": 40,
+        "weight": 0.75
+      },
+      "P4": {
+        "name": "A Level Structured Questions",
+        "max": 100,
+        "weight": 1.0
+      },
+      "P5": {
+        "name": "Planning, Analysis and Evaluation",
+        "max": 30,
+        "weight": 1.0
+      }
+    },
+    "thresholds": {
+      "A*": 207,
+      "A": 182,
+      "B": 158,
+      "C": 132,
+      "D": 106,
+      "E": 80
+    }
+  },
+  "9990": {
+    "name": "Psychology",
+    "max_weighted": 240,
+    "components": {
+      "P1": {
+        "name": "Approaches, Issues and Debates",
+        "max": 60,
+        "weight": 1.0
+      },
+      "P2": {
+        "name": "Research Methods",
+        "max": 60,
+        "weight": 1.0
+      },
+      "P3": {
+        "name": "Specialist Options: Theory",
+        "max": 60,
+        "weight": 1.0
+      },
+      "P4": {
+        "name": "Specialist Options: Case Studies",
+        "max": 60,
+        "weight": 1.0
+      }
+    },
+    "thresholds": {
+      "A*": 160,
+      "A": 144,
+      "B": 128,
+      "C": 110,
+      "D": 92,
+      "E": 75
+    }
+  },
+  "9699": {
+    "name": "Sociology",
+    "max_weighted": 240,
+    "components": {
+      "P1": {
+        "name": "Socialisation, Culture and Identity",
+        "max": 60,
+        "weight": 1.0
+      },
+      "P2": {
+        "name": "The Family",
+        "max": 60,
+        "weight": 1.0
+      },
+      "P3": {
+        "name": "Education",
+        "max": 50,
+        "weight": 1.0
+      },
+      "P4": {
+        "name": "Media, Religion and Global Development",
+        "max": 70,
+        "weight": 1.0
+      }
+    },
+    "thresholds": {
+      "A*": 179,
+      "A": 164,
+      "B": 149,
+      "C": 130,
+      "D": 111,
+      "E": 94
+    }
+  },
+  "9618": {
+    "name": "Computer Science",
+    "max_weighted": 300,
+    "components": {
+      "P1": {
+        "name": "Theory Fundamentals",
+        "max": 75,
+        "weight": 1.0
+      },
+      "P2": {
+        "name": "Fundamental Problem-solving and Programming Skills",
+        "max": 75,
+        "weight": 1.0
+      },
+      "P3": {
+        "name": "Advanced Theory",
+        "max": 75,
+        "weight": 1.0
+      },
+      "P4": {
+        "name": "Further Problem-solving and Programming Skills",
+        "max": 75,
+        "weight": 1.0
+      }
+    },
+    "thresholds": {
+      "A*": 230,
+      "A": 197,
+      "B": 163,
+      "C": 133,
+      "D": 104,
+      "E": 75
+    }
+  },
+  "9696": {
+    "name": "Geography",
+    "max_weighted": 240,
+    "components": {
+      "P1": {
+        "name": "Core Physical Geography",
+        "max": 60,
+        "weight": 1.0
+      },
+      "P2": {
+        "name": "Core Human Geography",
+        "max": 60,
+        "weight": 1.0
+      },
+      "P3": {
+        "name": "Advanced Physical Geography",
+        "max": 60,
+        "weight": 1.0
+      },
+      "P4": {
+        "name": "Advanced Human Geography",
+        "max": 60,
+        "weight": 1.0
+      }
+    },
+    "thresholds": {
+      "A*": 153,
+      "A": 136,
+      "B": 118,
+      "C": 103,
+      "D": 88,
+      "E": 74
+    }
+  },
+  "9231": {
+    "name": "Further Mathematics",
+    "max_weighted": 250,
+    "components": {
+      "P1": {
+        "name": "Further Pure Mathematics 1",
+        "max": 75,
+        "weight": 1.0
+      },
+      "P2": {
+        "name": "Further Pure Mathematics 2",
+        "max": 75,
+        "weight": 1.0
+      },
+      "P3": {
+        "name": "Further Mechanics",
+        "max": 50,
+        "weight": 1.0
+      },
+      "P4": {
+        "name": "Further Probability & Statistics",
+        "max": 50,
+        "weight": 1.0
+      }
+    },
+    "thresholds": {
+      "A*": 214,
+      "A": 184,
+      "B": 148,
+      "C": 124,
+      "D": 102,
+      "E": 80
+    }
+  },
+  "8028": {
+    "name": "French Language",
+    "max_weighted": 160,
+    "components": {
+      "P1": {
+        "name": "Listening",
+        "max": 40,
+        "weight": 1.0
+      },
+      "P2": {
+        "name": "Reading",
+        "max": 40,
+        "weight": 1.0
+      },
+      "P3": {
+        "name": "Writing",
+        "max": 40,
+        "weight": 1.0
+      },
+      "P4": {
+        "name": "Speaking",
+        "max": 65,
+        "weight": 0.61538
+      }
+    },
+    "thresholds": {
+      "A": 128,
+      "B": 115,
+      "C": 100,
+      "D": 85,
+      "E": 71
+    }
+  }
+}
