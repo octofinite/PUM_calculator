@@ -29,9 +29,6 @@ def calculate_weighted_user_score(component_inputs, component_metadata):
             weighted_score = std_equivalent * weight
             total_weighted += weighted_score
             
-    # Cambridge rounds totals to nearest integer? 
-    # Usually standard practice is to keep precision until final step, but thresholds are integers.
-    # We'll return float for precision against thresholds.
     return total_weighted
 
 def get_subset_max_weighted(selected_components, component_metadata):
@@ -85,8 +82,6 @@ def calculate_pum(student_weighted_score, effective_thresholds, subset_max_weigh
     
     if mark >= a_star:
         # A* range: 90 to 100
-        # Usually from Threshold A* to Max Mark? 
-        # Or Cambridge says A* is 90. 100 is Max.
         pum = 90 + ((mark - a_star) / (max_mark - a_star)) * 10
         grade = 'A*'
         if pum > 100: pum = 100

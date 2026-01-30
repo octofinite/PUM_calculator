@@ -34,16 +34,13 @@ def find_header_indices(table, keywords, max_scan_rows=3):
         
     for key in keywords:
         found = False
-        # Search exact match or inclusion in each column across rows
-        # We prefer "highest" row match? Or just any?
-        # Let's search column-wise? No, row-wise.
         
         for r_idx, row in enumerate(rows_str):
             for c_idx, cell in enumerate(row):
                 if key in cell:
                     indices[key] = c_idx
                     found = True
-                    break # Stop searching for this key in this row? NO, stop entirely for this key?
+                    break 
             if found: break
         
         if not found and key == "component": # Fallback for component (sometimes empty header but first col)

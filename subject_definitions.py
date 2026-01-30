@@ -7,7 +7,7 @@ IGCSE_SUBJECTS = {
     "0478": "Computer Science",
     "0455": "Economics",
     "0500": "English - First Language",
-    "0475": "English - Literature", # English Literature
+    "0475": "English - Literature", 
     "0680": "Environmental Management",
     "0520": "French - Foreign Language",
     "0460": "Geography",
@@ -29,7 +29,7 @@ ALEVEL_SUBJECTS = {
     "9618": "Computer Science",
     "9708": "Economics",
     "9093": "English Language",
-    "8028": "French Language", # AS Level only usually, but requested
+    "8028": "French Language", 
     "9696": "Geography",
     "9239": "Global Perspectives & Research",
     "9489": "History",
@@ -40,12 +40,10 @@ ALEVEL_SUBJECTS = {
     "9699": "Sociology"
 }
 
-# Years and Series to process
-# The user asked for "last 3 years (2023 onwards)"
-# Series: March, June, November
+
 YEARS = ["2023", "2024", "2025"]
 SERIES = ["march", "june", "november"]
 
-# Base URLs
+
 IGCSE_BASE_URL = "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-upper-secondary/cambridge-igcse/grade-threshold-tables/"
 ALEVEL_BASE_URL = "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-advanced/cambridge-international-as-and-a-levels/grade-threshold-tables/"
