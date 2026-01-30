@@ -177,10 +177,10 @@ for comp_id in selected_comp_ids:
         st.markdown(f"**{comp_id}** — <span style='font-size: 0.9em; color: #aaa;'>{c_name}</span>", unsafe_allow_html=True)
     
     with col2:
-        raw = st.number_input("", min_value=0, step=1, key=f"raw_in_{comp_id}", label_visibility="collapsed")
+        raw = st.number_input("", min_value=0, step=1, key=f"raw_in_{subject_code}_{comp_id}", label_visibility="collapsed")
     
     with col3:
-        total = st.number_input("", min_value=1, step=1, value=int(meta['max']), key=f"tot_in_{comp_id}", label_visibility="collapsed")
+        total = st.number_input("", min_value=1, step=1, value=int(meta['max']), key=f"tot_in_{subject_code}_{comp_id}", label_visibility="collapsed")
     
     with col4:
         st.markdown(f"x{meta['weight']}")
